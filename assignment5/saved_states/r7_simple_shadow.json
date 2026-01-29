@@ -1,0 +1,51 @@
+{
+  "camera_speed": 0.0010000000474974513,
+  "camera_to_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "downscale_factor": 8,
+  "gui_width": 512,
+  "ropt_bounces": 0,
+  "ropt_depth_max": 10.0,
+  "ropt_depth_min": 0.0,
+  "ropt_display_uv": false,
+  "ropt_filter_radius": 0.5,
+  "ropt_height": 200,
+  "ropt_output_image_path": "out/r7_simple_shadow.png",
+  "ropt_parallelize": false,
+  "ropt_pixel_filter": "box",
+  "ropt_random_seed": 0,
+  "ropt_samples_per_pixel": 1,
+  "ropt_sampling_pattern": "regular",
+  "ropt_shade_back": false,
+  "ropt_shadows": true,
+  "ropt_show_progress": true,
+  "ropt_statistics": false,
+  "ropt_transparent_shadows": false,
+  "ropt_width": 200,
+  "scene_path": "assets/scenes/r7_simple_shadow.txt",
+  "reference_image": "out/r7_simple_shadow_reference.png"
+}

@@ -1,0 +1,44 @@
+{
+    "camera": {
+        "center": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "rotation": [
+            [
+                0.9851912260055542,
+                0.013690154999494553,
+                -0.17091132700443268,
+                0.0
+            ],
+            [
+                -0.04435478895902634,
+                0.9832254648208618,
+                -0.17691901326179504,
+                0.0
+            ],
+            [
+                0.16562233865261078,
+                0.18187981843948364,
+                0.9692724943161011,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "zoom_distance": 10.0
+    },
+    "crude_boundaries": false,
+    "draw_frames": false,
+    "filename": "D:\\Aalto\\cs-c3100-2025\\assignment2\\assets\\curves\\extra\\gcyl\\weirder.json",
+    "mode": 0,
+    "show_surface": true,
+    "spline_tessellation": 32,
+    "subdivision": 0,
+    "wireframe": false
+}

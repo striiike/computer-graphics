@@ -1,0 +1,44 @@
+{
+    "camera": {
+        "center": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "rotation": [
+            [
+                -0.3192715644836426,
+                0.8907083868980408,
+                -0.32358139753341675,
+                0.0
+            ],
+            [
+                -0.0790860652923584,
+                0.31521767377853394,
+                0.9457182884216309,
+                0.0
+            ],
+            [
+                0.944357693195343,
+                0.32753169536590576,
+                -0.0301976278424263,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "zoom_distance": 4.290009021759033
+    },
+    "crude_boundaries": false,
+    "draw_frames": false,
+    "filename": "D:\\Aalto\\cs-c3100-2025\\assignment2\\assets\\curves\\extra\\srev\\wineglass.json",
+    "mode": 0,
+    "show_surface": true,
+    "spline_tessellation": 8,
+    "subdivision": 0,
+    "wireframe": false
+}

@@ -1,0 +1,25 @@
+build/
+package/
+imgui.ini
+.vscode/
+**/handout/latex_definitions.tex
+**/handout/*.log
+**/handout/*.aux
+**/handout/*.out
+**/handout/*.pdf
+**/handout/*.synctex.gz
+**/handout/*.bbl
+**/handout/*.blg
+
+**/__pycache__
+bootstrap.log
+grader_server.log
+README.md
+
+debug.png
+
+# Generated header files (created by generate_literal_header.py during build)
+*.generated.h
+
+saved_states/
+REPORT.md

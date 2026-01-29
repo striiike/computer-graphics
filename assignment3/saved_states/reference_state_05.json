@@ -1,0 +1,15 @@
+{
+    "animation_current_time": 3.2149999141693115,
+    "animation_mode": false,
+    "animation_speed_exponent": 0,
+    "camera_distance": 2.300002098083496,
+    "camera_height": 0.9999998807907104,
+    "camera_rotation": 2.7515928745269775,
+    "character_filename": "assets/characters/mocapguy.bvh",
+    "draw_joint_frames": true,
+    "draw_mode": "ssd_cpu",
+    "inverse_transpose_normals": false,
+    "reference_image": "saved_states/reference_state_05.png",
+    "selected_joint": 0,
+    "shading_toggle": true
+}

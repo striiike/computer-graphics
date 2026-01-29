@@ -1,0 +1,15 @@
+{
+    "animation_current_time": 66.2532958984375,
+    "animation_mode": false,
+    "animation_speed_exponent": 0,
+    "camera_distance": 1.1399998664855957,
+    "camera_height": 0.9999998807907104,
+    "camera_rotation": 2.711592435836792,
+    "character_filename": "assets/characters/lafan1/dance1_subject1.bvh",
+    "draw_joint_frames": true,
+    "draw_mode": "skeleton",
+    "inverse_transpose_normals": true,
+    "reference_image": "saved_states/reference_state_07.png",
+    "selected_joint": 0,
+    "shading_toggle": true
+}

@@ -1,0 +1,35 @@
+# Build directories
+build/
+out/
+x64/
+Debug/
+Release/
+
+# Dependencies
+vcpkg_installed/
+
+# IDE settings
+.vs/
+.vscode/
+*.user
+*.suo
+*.opensdf
+*.sdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Binaries/Archives
+*.exe
+*.dll
+*.lib
+*.pdb
+*.zip
+*.rar
+*.7z
+
+# Logs
+*.log
+
+slides/

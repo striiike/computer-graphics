@@ -1,0 +1,18 @@
+{
+    "camera_angle": -2.4899988174438477,
+    "cloth_drag_k": 0.07999999821186066,
+    "cloth_height": 20,
+    "cloth_spring_k": 300.0,
+    "cloth_width": 20,
+    "integrator": "midpoint",
+    "particle_system": "cloth",
+    "pendulum_drag_k": 0.5,
+    "pendulum_length": 4,
+    "pendulum_spring_k": 1000.0,
+    "reference_image": "saved_states/reference_state_05.png",
+    "shading": false,
+    "spring_drag_k": 0.5,
+    "spring_k": 30.0,
+    "step_size": 9.999999747378752e-05,
+    "target_step": 0
+}

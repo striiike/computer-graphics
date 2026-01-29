@@ -1,0 +1,45 @@
+{
+    "age_based_coloring": false,
+    "camera": {
+        "center": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "rotation": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "zoom_distance": 10.0
+    },
+    "crude_boundaries": false,
+    "draw_frames": false,
+    "filename": "D:\\Aalto\\cs-c3100-2025\\assignment2\\assets\\curves\\kappa_closed.json",
+    "mode": 0,
+    "show_surface": false,
+    "spline_tessellation": 32,
+    "subdivision": 0,
+    "wireframe": false
+}

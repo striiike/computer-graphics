@@ -1,0 +1,45 @@
+{
+    "age_based_coloring": false,
+    "camera": {
+        "center": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "rotation": [
+            [
+                0.9921594858169556,
+                0.020495884120464325,
+                0.12328679859638214,
+                0.0
+            ],
+            [
+                -0.03220929950475693,
+                0.9950718283653259,
+                0.093780517578125,
+                0.0
+            ],
+            [
+                -0.12075711041688919,
+                -0.09701620042324066,
+                0.9879299402236938,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "zoom_distance": 10.0
+    },
+    "crude_boundaries": false,
+    "draw_frames": false,
+    "filename": "D:\\Aalto\\cs-c3100-2025\\assignment2\\assets\\curves\\tretoil_cylinder.json",
+    "mode": 0,
+    "show_surface": true,
+    "spline_tessellation": 32,
+    "subdivision": 0,
+    "wireframe": false
+}
